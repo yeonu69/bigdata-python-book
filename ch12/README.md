@@ -1,10 +1,11 @@
 # 12장 작년 이맘때처럼: 시계열 분석
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch12/12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v4.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch12/12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v5.ipynb)
 
 | 파일 | 설명 |
 |---|---|
-| [`12장_시계열_실습_colab_v4.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v4.ipynb) | 실습 노트북(v4, 지금 판). 책에서 [코랩 실습] 상자로 줄인 실습 예제 12-2~12-4(☆), 12-7·12-9의 더 하기 단계, 미니 프로젝트 전체 코드가 여기 있습니다. 실행 결과가 들어 있고, [직접 해보기] 답은 맨 끝에 있습니다. 책의 번호와 같습니다. |
+| [`12장_시계열_실습_colab_v5.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v5.ipynb) | 실습 노트북(v5, 지금 판, 쉬운 판). 원고 v11과 같은 코드입니다. ★ 실습(12-1, 12-5~12-9)을 판다스 기본과 `for` 문만으로 다시 썼고(한 칸에 한 가지 일), 빠진 어려운 코드(무게 13개 이동평균, shift 누수, 틀리는 방향, 랜덤워크, 요일별 오차 등)는 맨 끝 [더 해 보기 1~5]에 있습니다. ☆ 12-2~12-4와 미니 프로젝트는 v4와 같습니다. 결과 숫자는 책과 같습니다. |
+| [`12장_시계열_실습_colab_v4.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v4.ipynb) | 이전 판 노트북(v4). 강의 슬라이드 v13의 QR이 가리킵니다. |
 | [`12장_시계열_실습_colab_v3.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v3.ipynb) | 이전 판 노트북(v3). |
 | [`12장_시계열_실습_colab_v2.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v2.ipynb) | 이전 판 노트북(본문 실습이 독일 전력). |
 | [`practice_ch12.py`](practice_ch12.py) | v3 노트북과 같은 코드를 파이썬 파일 하나로 모은 것(본문은 한국 전력, MP-k는 독일 전력 미니 프로젝트). `# ### 12-k` 조각 하나가 [파이썬 실습 12-k] 하나입니다. |
