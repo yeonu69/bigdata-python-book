@@ -1,10 +1,10 @@
 # 7장 끼리끼리 모으기: 군집화
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch07/7%EC%9E%A5_%EA%B5%B0%EC%A7%91%ED%99%94_%EC%8B%A4%EC%8A%B5_colab_v3.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch07/7%EC%9E%A5_%EA%B5%B0%EC%A7%91%ED%99%94_%EC%8B%A4%EC%8A%B5_colab_v12.ipynb)
 
 | 파일 | 설명 |
 |---|---|
-| [`7장_군집화_실습_colab_v3.ipynb`](7%EC%9E%A5_%EA%B5%B0%EC%A7%91%ED%99%94_%EC%8B%A4%EC%8A%B5_colab_v3.ipynb) | 실습 노트북. 책의 [파이썬 실습], 미니 프로젝트, 연습문제 정답 코드가 책과 같은 번호로 들어 있습니다. 실습 7-1·7-5·7-10과 연습문제 7-6이 지진을 세계지도 위에 찍고, 책에 없는 🗺️ **지도로 보기** 셀 3개가 지도로 분석을 더합니다(지도 자료: [Natural Earth](https://www.naturalearthdata.com/), 퍼블릭 도메인). |
+| [`7장_군집화_실습_colab_v12.ipynb`](7%EC%9E%A5_%EA%B5%B0%EC%A7%91%ED%99%94_%EC%8B%A4%EC%8A%B5_colab_v12.ipynb) | 실습 노트북(v12, 지금 판). 책의 [실습 예제]와 ☆ [코랩 실습] 7-7~7-11, 미니 프로젝트, 연습문제 정답 코드가 책과 같은 번호로 들어 있습니다. 실습 7-5에서 세 유형을 세계지도 위에 찍어 봅니다. 지진 데이터는 캐글에서 먼저 받고, 안 되면 이 저장소의 `data/`에서 받습니다. |
 | [`practice_ch07.py`](practice_ch07.py) | 같은 코드를 파이썬 파일 하나로 모은 것. `# ### 7-k` 조각 하나가 [파이썬 실습 7-k] 하나입니다. |
 | [군집화 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch07/) | 책 04절의 [시뮬레이터로 해 보기]. 웹 브라우저에서 거리와 표준화, k-평균의 배정과 갱신, 엘보우와 실루엣, 지진 세 유형 나누기를 직접 움직여 봅니다. 책의 지진 데이터에서 뽑은 1,500건과 책의 숫자가 들어 있습니다. 파일: [`sim/ch07/index.html`](../sim/ch07/index.html) |
 
