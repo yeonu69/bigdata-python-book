@@ -5,7 +5,6 @@
 | 파일 | 설명 |
 |---|---|
 | [`9장_분류_실습_colab_v4.ipynb`](9%EC%9E%A5_%EB%B6%84%EB%A5%98_%EC%8B%A4%EC%8A%B5_colab_v4.ipynb) | 실습 노트북. 책의 [실습 예제 9-1~9-11], 책에는 할 일만 있고 코드는 여기에만 있는 [코랩 실습 9-1~9-3](☆ 선택), 미니 프로젝트, 연습문제 9-6 정답 코드가 책과 같은 번호로 들어 있습니다. |
-| [`practice_ch09.py`](practice_ch09.py) | 같은 코드를 파이썬 파일 하나로 모은 것. `# ### [실습 예제 9-k]`·`# ### [코랩 실습 9-k]` 조각 하나가 책의 실습 하나입니다. |
 | [분류분석 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch09/) | 책 04절의 [시뮬레이터로 해 보기]. 웹 브라우저에서 시그모이드, 문턱값과 혼동행렬(ROC·PR 곡선), 베이즈와 나이브 베이즈, 결정 경계와 규제를 직접 움직여 봅니다. 책의 스팸 문자 데이터로 계산한 값이 들어 있습니다. 파일: [`sim/ch09/index.html`](../sim/ch09/index.html) |
 
 ## 이 저장소에 들어 있는 데이터 (`data/`)
@@ -24,10 +23,3 @@
 | 파일 | 쓰는 곳 | 크기 | 내용과 출처 | 주소 |
 |---|---|---|---|---|
 | sms.tsv | 본문 | 0.5MB | UCI 머신러닝 저장소 #228 SMS Spam Collection | [바로 가기](https://raw.githubusercontent.com/justmarkham/pycon-2016-tutorial/master/data/sms.tsv) |
-
-## 파이썬 파일로 실행하기
-
-```bash
-cd ch09/data
-python ../practice_ch09.py
-```

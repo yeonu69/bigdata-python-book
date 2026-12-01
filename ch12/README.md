@@ -5,7 +5,6 @@
 | 파일 | 설명 |
 |---|---|
 | [`12장_시계열_실습_colab_v6.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v6.ipynb) | 실습 노트북(v6, 지금 판, 쉬운 개념판). 원고 v12와 같은 코드입니다. 통계 식과 어려운 개념(ADF 검정, 항공사 모델 식·AIC, 지수평활 손 계산)은 맨 끝 [심화 1~3]으로 옮기고, 그 자리에 ARIMA를 쉽게 익히는 ★ 실습 12-4(세 글자 풀기 → 회귀로 AR(1) 숫자 찾기 → 차분 → 작은 ARIMA → 계절 ARIMA와 기준선 비교)를 넣었습니다. 결과 숫자는 책과 같습니다. |
-| [`practice_ch12.py`](practice_ch12.py) | v3 노트북과 같은 코드를 파이썬 파일 하나로 모은 것(본문은 한국 전력, MP-k는 독일 전력 미니 프로젝트). `# ### 12-k` 조각 하나가 [파이썬 실습 12-k] 하나입니다. |
 | [시계열 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch12/) | 책 04절의 [시뮬레이터로 해 보기]. 웹 브라우저에서 이동평균과 계절 지수, 자기상관과 차분, 지수평활, 기준선 겨루기와 오차(MAE·MAPE)를 직접 움직여 봅니다. 책의 항공 승객과 한국 전력 데이터로 계산한 값이 들어 있습니다. 파일: [`sim/ch12/index.html`](../sim/ch12/index.html) |
 
 ## 이 저장소에 들어 있는 데이터 (`data/`)
@@ -24,10 +23,3 @@
 |---|---|---|---|---|
 | airline-passengers.csv | 본문 | 2KB | 국제선 항공 승객 1949~1960 (Box & Jenkins) | [바로 가기](https://raw.githubusercontent.com/jbrownlee/Datasets/master/airline-passengers.csv) |
 | opsd_germany_daily.csv | 미니 프로젝트 | 0.2MB | Open Power System Data, 독일 일별 전력 소비·풍력·태양광 2006~2017 | [바로 가기](https://raw.githubusercontent.com/jenfly/opsd/master/opsd_germany_daily.csv) |
-
-## 파이썬 파일로 실행하기
-
-```bash
-cd ch12/data
-python ../practice_ch12.py
-```

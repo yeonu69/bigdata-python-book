@@ -5,7 +5,6 @@
 | 파일 | 설명 |
 |---|---|
 | [`13장_피지컬AI_실습_colab_v8.ipynb`](13%EC%9E%A5_%ED%94%BC%EC%A7%80%EC%BB%ACAI_%EC%8B%A4%EC%8A%B5_colab_v8.ipynb) | **쉬운 개념 판(책 v12판과 같은 번호·같은 코드)**. 통계·수학 식을 줄이고 [알고리즘 따라 하기 13-1]~[13-4]를 꼭대기 세기, 틀린 개수 세기, 다수결 표처럼 쉬운 계산으로 바꾸었습니다. 책에서 뺀 FFT 계산 원리, 지니 불순도, 숲의 표본 뽑기, 식 계산은 끝의 [더 해 보기 4~7](선택·심화)에 있습니다. |
-| [`practice_ch13.py`](practice_ch13.py) | 같은 코드를 파이썬 파일 하나로 모은 것. `# ### 13-k` 조각 하나가 [파이썬 실습 13-k] 하나입니다. |
 | [피지컬 AI 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch13/) | 책 04절의 [시뮬레이터로 해 보기]. 웹 브라우저에서 샘플링과 FFT, 중력과 기울기, 사람 단위로 나누기(데이터 누수), 출력과 고장을 직접 움직여 봅니다. 책의 동작 인식(HAR)·공장 기계(AI4I) 데이터로 계산한 값이 들어 있습니다. 파일: [`sim/ch13/index.html`](../sim/ch13/index.html) |
 
 ## 이 저장소에 들어 있는 데이터 (`data/`)
@@ -31,10 +30,3 @@
 | ai4i2020.csv | 13-6 | 0.5MB | UCI 머신러닝 저장소 #601 AI4I 2020 Predictive Maintenance | [바로 가기](https://raw.githubusercontent.com/lingchenlijing/AI4I-2020-Predictive-Maintenance-Dataset/master/data/ai4i2020.csv) |
 
 교수용 정답 예시(종합 프로젝트 주제별 모범 풀이)는 이 저장소에 넣지 않았습니다.
-
-## 파이썬 파일로 실행하기
-
-```bash
-cd ch13/data
-python ../practice_ch13.py
-```
