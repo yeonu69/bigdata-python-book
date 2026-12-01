@@ -1,10 +1,11 @@
 # 12장 작년 이맘때처럼: 시계열 분석
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch12/12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v5.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch12/12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v6.ipynb)
 
 | 파일 | 설명 |
 |---|---|
-| [`12장_시계열_실습_colab_v5.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v5.ipynb) | 실습 노트북(v5, 지금 판, 쉬운 판). 원고 v11과 같은 코드입니다. ★ 실습(12-1, 12-5~12-9)을 판다스 기본과 `for` 문만으로 다시 썼고(한 칸에 한 가지 일), 빠진 어려운 코드(무게 13개 이동평균, shift 누수, 틀리는 방향, 랜덤워크, 요일별 오차 등)는 맨 끝 [더 해 보기 1~5]에 있습니다. ☆ 12-2~12-4와 미니 프로젝트는 v4와 같습니다. 결과 숫자는 책과 같습니다. |
+| [`12장_시계열_실습_colab_v6.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v6.ipynb) | 실습 노트북(v6, 지금 판, 쉬운 개념판). 원고 v12와 같은 코드입니다. 통계 식과 어려운 개념(ADF 검정, 항공사 모델 식·AIC, 지수평활 손 계산)은 맨 끝 [심화 1~3]으로 옮기고, 그 자리에 ARIMA를 쉽게 익히는 ★ 실습 12-4(세 글자 풀기 → 회귀로 AR(1) 숫자 찾기 → 차분 → 작은 ARIMA → 계절 ARIMA와 기준선 비교)를 넣었습니다. 결과 숫자는 책과 같습니다. |
+| [`12장_시계열_실습_colab_v5.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v5.ipynb) | 이전 판 노트북(v5, 쉬운 실습판). 원고 v11과 같은 코드입니다. ★ 실습(12-1, 12-5~12-9)을 판다스 기본과 `for` 문만으로 다시 썼고(한 칸에 한 가지 일), 빠진 어려운 코드(무게 13개 이동평균, shift 누수, 틀리는 방향, 랜덤워크, 요일별 오차 등)는 맨 끝 [더 해 보기 1~5]에 있습니다. ☆ 12-2~12-4와 미니 프로젝트는 v4와 같습니다. 결과 숫자는 책과 같습니다. |
 | [`12장_시계열_실습_colab_v4.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v4.ipynb) | 이전 판 노트북(v4). 강의 슬라이드 v13의 QR이 가리킵니다. |
 | [`12장_시계열_실습_colab_v3.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v3.ipynb) | 이전 판 노트북(v3). |
 | [`12장_시계열_실습_colab_v2.ipynb`](12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v2.ipynb) | 이전 판 노트북(본문 실습이 독일 전력). |
