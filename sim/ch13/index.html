@@ -345,7 +345,7 @@ if (location.hash === "#practice"){ const go = () => { const t = document.getEle
   </div>
   <div class="side">
     <div class="card">
-      <h2> 가장 높은 주파수 = fs ÷ 2 · 칸 간격 = fs ÷ N</h2>
+      <h2> 볼 수 있는 가장 빠른 리듬 = 1초에 재는 횟수의 절반</h2>
       <div class="stats">
         <div class="stat"><b>샘플링 주파수 fs</b><span id="s-fs">–</span></div>
         <div class="stat"><b>윈도우 칸 수 N (길이)</b><span id="s-n">–</span></div>
@@ -373,7 +373,7 @@ if (location.hash === "#practice"){ const go = () => { const t = document.getEle
       </div>
       <details><summary>계산 과정 보기</summary><div class="calc" id="s-calc"></div></details>
     </div>
-    <div class="box"><strong>해 볼 것</strong>① 책 데이터 "걷기"에서 가장 센 주파수가 1.95Hz, 1분에 117걸음인지 확인합니다([예제 13-1]). ② 재는 빠르기를 5Hz로 내리면 걷기의 봉우리가 사라지고 볼 수 있는 주파수가 2.5Hz까지로 줄어듭니다. ③ 가상 물결을 8Hz, 재는 빠르기를 10Hz로 두면 2Hz짜리 느린 물결로 잘못 보입니다. ④ N을 256으로 늘리면 칸 간격이 0.39Hz에서 0.20Hz로 촘촘해집니다.</div>
+    <div class="box"><strong>해 볼 것</strong>① 책 데이터 "걷기"에서 가장 센 주파수가 1.95Hz, 1분에 117걸음인지 확인합니다([실습 예제 13-2]). ② 재는 빠르기를 5Hz로 내리면 걷기의 봉우리가 사라지고 볼 수 있는 주파수가 2.5Hz까지로 줄어듭니다. ③ 가상 물결을 8Hz, 재는 빠르기를 10Hz로 두면 2Hz짜리 느린 물결로 잘못 보입니다. ④ N을 256으로 늘리면 칸 간격이 0.39Hz에서 0.20Hz로 촘촘해집니다.</div>
   </div>
 </section>
 
@@ -385,13 +385,13 @@ if (location.hash === "#practice"){ const go = () => { const t = document.getEle
   </div>
   <div class="side">
     <div class="card">
-      <h2> |a| = √(aₓ² + a_y² + a_z²) · θ = arccos(a ÷ |a|)</h2>
+      <h2> 세 축이 나눠 읽는 중력: 가만히 있으면 모두 합쳐 약 1g</h2>
       <div class="eq" id="t-eq">–</div>
       <div class="stats">
-        <div class="stat"><b>크기 |a|</b><span id="t-m">–</span></div>
-        <div class="stat"><b>x축과의 각도 θₓ</b><span id="t-ax">–</span></div>
-        <div class="stat"><b>y축과의 각도 θ_y</b><span id="t-ay">–</span></div>
-        <div class="stat"><b>z축과의 각도 θ_z</b><span id="t-az">–</span></div>
+        <div class="stat"><b>모두 합친 세기</b><span id="t-m">–</span></div>
+        <div class="stat"><b>x축과의 각도</b><span id="t-ax">–</span></div>
+        <div class="stat"><b>y축과의 각도</b><span id="t-ay">–</span></div>
+        <div class="stat"><b>z축과의 각도</b><span id="t-az">–</span></div>
       </div>
       <p class="read" id="t-read"></p>
     </div>
@@ -400,7 +400,7 @@ if (location.hash === "#practice"){ const go = () => { const t = document.getEle
       <label class="sl">aₓ <input type="range" id="t-x" min="-1.2" max="1.2" step="0.01" value="1"><output id="t-xo"></output></label>
       <label class="sl">a_y <input type="range" id="t-y" min="-1.2" max="1.2" step="0.01" value="0"><output id="t-yo"></output></label>
       <label class="sl">a_z <input type="range" id="t-z" min="-1.2" max="1.2" step="0.01" value="0"><output id="t-zo"></output></label>
-      <p class="sub">책의 동작별 평균(실습 13-2)</p>
+      <p class="sub">책의 동작별 평균(실습 예제 13-2)</p>
       <div class="row" id="t-pre"></div>
       <div class="row" style="margin-top:6px"><button class="b" id="t-ex">수학 예: (0, 0.6, 0.8)</button></div>
     </div>
@@ -451,7 +451,7 @@ if (location.hash === "#practice"){ const go = () => { const t = document.getEle
   </div>
   <div class="side">
     <div class="card">
-      <h2> P = T × 2π × n ÷ 60</h2>
+      <h2> 출력(W) ≈ 토크 × 회전수 × 0.105</h2>
       <div class="eq" id="w-eq">–</div>
       <div class="stats">
         <div class="stat"><b>출력 P</b><span id="w-p">–</span></div>
@@ -468,10 +468,10 @@ if (location.hash === "#practice"){ const go = () => { const t = document.getEle
       <div class="row" style="margin-top:6px"><button class="b" id="w-ex1">예: 40Nm, 1,500rpm</button><button class="b" id="w-ex2">예: 60Nm, 1,450rpm</button></div>
       <div class="chk"><label><input type="checkbox" id="w-other" checked> 다른 고장(열·과부하 등)도 보기</label></div>
     </div>
-    <div class="box"><strong>해 볼 것</strong>① 40Nm·1,500rpm이 6,283W인지 확인하고, 60Nm·1,450rpm으로 바꾸면 9,000W 선을 넘는 것을 봅니다(4.3의 예). ② 빨간 점(전력 고장 95건)이 모두 두 곡선 바깥에 있는지 봅니다. 규칙과 라벨이 한 건도 어긋나지 않는 합성 데이터의 흔적입니다. ③ 토크와 회전수를 따로 보면 고장이 흩어져 보이지만, 곱한 출력으로 보면 한 줄 규칙이 됩니다. 단위를 아는 특징의 힘입니다.</div>
+    <div class="box"><strong>해 볼 것</strong>① 40Nm·1,500rpm이 6,283W인지 확인하고, 60Nm·1,450rpm으로 바꾸면 9,000W 선을 넘는 것을 봅니다([예제 13-9]). ② 빨간 점(전력 고장 95건)이 모두 두 곡선 바깥에 있는지 봅니다. 규칙과 라벨이 한 건도 어긋나지 않는 합성 데이터의 흔적입니다. ③ 토크와 회전수를 따로 보면 고장이 흩어져 보이지만, 곱한 출력으로 보면 한 줄 규칙이 됩니다. 단위를 아는 특징의 힘입니다.</div>
   </div>
 </section>
-<p class="hint" style="text-align:center">13장 05절 파이썬 실습의 숫자(실습 13-2, 13-4, 13-6)와 같은 데이터로 계산했습니다. 인터넷 없이도 이 파일 하나로 열립니다.</p>
+<p class="hint" style="text-align:center">13장 03절 파이썬 실습의 숫자(실습 예제 13-2, 13-4, 13-6)와 같은 데이터로 계산했습니다. 인터넷 없이도 이 파일 하나로 열립니다.</p>
 </div>
 
 <script>
@@ -585,7 +585,7 @@ function sDraw() {
       : `<span class="warn">5Hz로 재면 볼 수 있는 주파수가 2.5Hz까지뿐이고 점이 ${N}개라 걸음 모양이 무너집니다.</span> 걸음(약 2Hz)의 두 배 넘게 빨리 재야 합니다.`;
   } else r = `앉아 있으면 1g 근처에서 거의 움직이지 않습니다. 가장 센 칸이 있어도 세기 자체가 아주 작아 리듬이라 할 수 없습니다. 흔들림(표준편차)이 동작을 가르는 가장 강한 단서인 까닭입니다.`;
   $("s-read").innerHTML = r;
-  $("s-calc").textContent = `fs = ${fmt(fs, 0)}Hz, N = ${N}칸 → 윈도우 길이 = N ÷ fs = ${fmt(N / fs, 2)}초\n가장 높은 주파수 = fs ÷ 2 = ${fmt(ny, 2)}Hz\n칸 간격 = fs ÷ N = ${fmt(df, 4)}Hz\n칸 수 = N ÷ 2 + 1 = ${A.length}개\n가장 센 칸 = ${pk}번째 → ${pk} × ${fmt(df, 4)} = ${fmt(pk * df, 3)}Hz\n× 60 = 1분에 ${fmt(pk * df * 60, 1)}번`;
+  $("s-calc").textContent = `1초에 ${fmt(fs, 0)}번 재고, 윈도우는 ${N}칸 → 윈도우 길이 ${fmt(N / fs, 2)}초\n볼 수 있는 가장 빠른 리듬 = ${fmt(fs, 0)} ÷ 2 = ${fmt(ny, 2)}Hz\n주파수 칸 간격 = ${fmt(df, 4)}Hz, 칸 수 ${A.length}개\n가장 센 칸 = ${pk}번째 → ${pk} × ${fmt(df, 4)} = ${fmt(pk * df, 3)}Hz\n× 60 = 1분에 ${fmt(pk * df * 60, 1)}번`;
 }
 function ticks(a, b) { const s = b - a, st = s > 40 ? 10 : s > 12 ? 5 : s > 6 ? 2 : s > 2.6 ? 1 : 0.5; const o = []; for (let v = a; v <= b + 1e-9; v += st) o.push(+v.toFixed(2)); return o; }
 ["s-walk", "s-sit", "s-wave"].forEach(id => $(id).addEventListener("click", () => {
@@ -632,7 +632,7 @@ function tDraw() {
   el("path", {d: `M${cx - 6} ${cy + gl - 9}L${cx} ${cy + gl}L${cx + 6} ${cy + gl - 9}`, fill: "none", stroke: "var(--ink)", "stroke-width": 3}, svg);
   txt(svg, cx + 8, cy + gl, "중력 (아래)", {fill: "var(--ink)", "font-size": 12});
   txt(svg, cx, 412, `x-y 평면에서 본 모습 (z축 값 ${sn(a[2], 2)}g는 화면을 뚫고 나오는 방향)`, {"text-anchor": "middle", "font-size": 11});
-  $("t-eq").textContent = `√(${fmt(a[0], 2)}² + ${fmt(a[1], 2)}² + ${fmt(a[2], 2)}²) = ${fmt(m, 3)}g`;
+  $("t-eq").textContent = `x ${fmt(a[0], 2)}g, y ${fmt(a[1], 2)}g, z ${fmt(a[2], 2)}g → 모두 합친 세기 ${fmt(m, 3)}g`;
   $("t-m").textContent = fmt(m, 3) + "g";
   ["t-ax", "t-ay", "t-az"].forEach((id, i) => $(id).textContent = fmt(th[i], 1) + "°");
   let r = `가장 많이 1g를 받는 축은 ${["x", "y", "z"][a.map(Math.abs).indexOf(Math.max(...a.map(Math.abs)))]}축입니다. `;
@@ -728,7 +728,7 @@ function wDraw() {
   const t = +$("w-t").value, n = +$("w-n").value, P0 = t * PW(n);
   el("circle", {cx: wAx.X(n), cy: wAx.Y(t), r: 7, fill: "var(--mine)", stroke: "#fff", "stroke-width": 2}, svg);
   $("w-to").textContent = fmt(t, 1); $("w-no").textContent = fmt(n, 0);
-  $("w-eq").textContent = `${fmt(t, 1)} × 2π × ${fmt(n, 0)} ÷ 60 = ${W0(P0)}W`;
+  $("w-eq").textContent = `${fmt(t, 1)} × ${fmt(n, 0)} × 0.105 ≈ ${W0(P0)}W`;
   $("w-p").textContent = W0(P0) + "W";
   const bi = P0 < 3500 ? 0 : P0 < 5000 ? 1 : P0 < 7000 ? 2 : P0 < 9000 ? 3 : 4, b = D.power_bins[bi];
   $("w-bin").textContent = b[0] + "W"; $("w-rate").textContent = fmt(b[2], 1) + "%"; $("w-cnt").textContent = fmt(b[1], 0) + "건";
