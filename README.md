@@ -27,6 +27,7 @@
 | 9장 | 스팸일까, 아닐까: 분류 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch09/9%EC%9E%A5_%EB%B6%84%EB%A5%98_%EC%8B%A4%EC%8A%B5_colab_v4.ipynb) | [ch09](ch09/) |
 | 10장 | 스무고개와 집단지성: 결정나무와 앙상블 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch10/10%EC%9E%A5_%ED%8A%B8%EB%A6%AC%EC%95%99%EC%83%81%EB%B8%94_%EC%8B%A4%EC%8A%B5_colab_v10.ipynb) | [ch10](ch10/) |
 | 11장 | 리뷰 속 마음 읽기: 텍스트 분석 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch11/11%EC%9E%A5_%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%B6%84%EC%84%9D_%EC%8B%A4%EC%8A%B5_colab_v8.ipynb) | [ch11](ch11/) |
+| 11주차 강의 | 끼리끼리 모으기: 군집화 (책 7장, 번호만 11) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/lecture11_clustering/11%EC%9E%A5_%EA%B5%B0%EC%A7%91%ED%99%94_%EC%8B%A4%EC%8A%B5_colab_v12.ipynb) | [lecture11_clustering](lecture11_clustering/) |
 | 12장 | 작년 이맘때처럼: 시계열 분석 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch12/12%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EC%8B%A4%EC%8A%B5_colab_v6.ipynb) | [ch12](ch12/) |
 | 13장 | 몸을 가진 AI: 센서 데이터로 읽는 피지컬 AI | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yeonu69/bigdata-python-book/blob/main/ch13/13%EC%9E%A5_%ED%94%BC%EC%A7%80%EC%BB%ACAI_%EC%8B%A4%EC%8A%B5_colab_v8.ipynb) | [ch13](ch13/) |
 
@@ -49,6 +50,7 @@
 | 9장 | [분류분석 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch09/) | 웹 브라우저에서 시그모이드, 문턱값과 혼동행렬(ROC·PR 곡선), 베이즈와 나이브 베이즈, 결정 경계와 규제를 직접 움직여 봅니다. 책의 스팸 문자 데이터로 계산한 값이 들어 있습니다. |
 | 10장 | [트리·앙상블 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch10/) | 웹 브라우저에서 지니 불순도와 첫 질문, 깊이와 과적합, 다수결과 숲(상관 ρ), 부스팅의 잔차와 학습률을 직접 움직여 봅니다. 책의 은행 기록으로 계산한 값이 들어 있습니다. |
 | 11장 | [텍스트 분석 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch11/) | 웹 브라우저에서 TF-IDF 계산, 코사인 유사도, 로지스틱 회귀의 조각 점수 합, 확신과 망설임(사람에게 넘길 구간)을 직접 움직여 봅니다. 책의 영화 리뷰 모델(시험 정확도 87.1%)로 계산한 값이 들어 있습니다. |
+| 11주차 강의 | [군집화 시뮬레이터 (11주차)](https://yeonu69.github.io/bigdata-python-book/sim/lecture11/) | 책 7장 군집화 시뮬레이터와 같고, 번호만 강의 순서(11)에 맞췄습니다. |
 | 12장 | [시계열 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch12/) | 웹 브라우저에서 이동평균과 계절 지수, 자기상관과 차분, 지수평활, 기준선 겨루기와 오차(MAE·MAPE)를 직접 움직여 보고, 실습 따라 하기 탭에서 항공 승객 ARIMA와 한국 전력 예측을 한 단계씩 따라갑니다. 책의 항공 승객과 한국 전력 데이터로 계산한 값이 들어 있습니다. |
 | 13장 | [피지컬 AI 시뮬레이터](https://yeonu69.github.io/bigdata-python-book/sim/ch13/) | 웹 브라우저에서 샘플링과 FFT, 중력과 기울기, 사람 단위로 나누기(데이터 누수), 출력과 고장을 직접 움직여 봅니다. 책의 동작 인식(HAR)·공장 기계(AI4I) 데이터로 계산한 값이 들어 있습니다. |
 
